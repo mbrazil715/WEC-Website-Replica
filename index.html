@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEC Energy Group Replica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        wec: {
+                            blue: '#005b9f',
+                            darkblue: '#003a70',
+                            lightblue: '#0090d0',
+                            green: '#008542',
+                            orange: '#c85a17',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Arial', 'Helvetica', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for elements that need specific design tweaks */
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1541884481005-72863920c749?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .logo-bars {
+            transform: skewX(-15deg);
+        }
+        
+        .active-hero-link {
+            background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 100%);
+            border-left: 4px solid #0090d0;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- Header Section -->
+    <header class="bg-white border-b border-gray-200">
+        <!-- Top Utility Bar -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row justify-end items-center text-xs font-semibold text-gray-600 gap-4 sm:gap-6">
+            <a href="#" class="text-wec-blue hover:underline flex items-center gap-1">
+                Sign in shareholder account <i class="fas fa-caret-right"></i>
+            </a>
+            <div class="text-wec-blue">
+                NYSE WEC: <span class="text-gray-800">$113.11 -1.56</span>
+            </div>
+            <div class="relative flex items-center">
+                <i class="fas fa-search absolute left-2 text-gray-400"></i>
+                <input type="text" placeholder="Search WEC Energy Group" class="pl-7 pr-2 py-1 border border-gray-300 rounded text-xs w-48 focus:outline-none focus:border-wec-blue">
+            </div>
+        </div>
+
+        <!-- Main Navigation -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row justify-between items-center bg-white relative z-10 -mb-6 md:-mb-10 lg:-mb-12" style="background-color: transparent;">
+            
+            <!-- Logo Approximation -->
+            <div class="flex items-center bg-white p-3 pr-6 shadow-sm border border-gray-100 z-20">
+                <div class="flex mr-2 logo-bars">
+                    <div class="w-2.5 h-8 bg-wec-lightblue mr-0.5"></div>
+                    <div class="w-2.5 h-8 bg-wec-blue mr-0.5"></div>
+                    <div class="w-2.5 h-8 bg-wec-darkblue mr-1"></div>
+                </div>
+                <div class="flex flex-col justify-center">
+                    <span class="text-wec-darkblue font-bold text-xl italic leading-none">WEC</span>
+                    <span class="text-gray-500 italic text-sm leading-tight">Energy Group</span>
+                </div>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="mt-4 md:mt-0 bg-white md:bg-transparent pb-4 md:pb-0 z-20 w-full md:w-auto">
+                <ul class="flex flex-wrap justify-center md:justify-end gap-6 font-bold text-sm text-gray-800">
+                    <li><a href="#" class="hover:text-wec-blue transition-colors">Investors</a></li>
+                    <li><a href="#" class="hover:text-wec-blue transition-colors">Governance</a></li>
+                    <li><a href="#" class="hover:text-wec-blue transition-colors">Corporate Responsibility</a></li>
+                    <li><a href="#" class="hover:text-wec-blue transition-colors">Community</a></li>
+                    <li><a href="#" class="hover:text-wec-blue transition-colors">Careers</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-[350px] md:h-[450px] relative mt-0 md:mt-4 lg:mt-6 z-0 flex items-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex flex-col md:flex-row justify-between items-center pt-16 md:pt-0">
+            
+            <!-- Left Hero Links -->
+            <div class="w-full md:w-1/3 flex flex-col gap-2">
+                <a href="#" class="active-hero-link text-white text-xl md:text-2xl font-bold py-3 px-4 flex justify-between items-center shadow-lg w-full md:w-[120%] relative z-10">
+                    Earnings results 
+                    <div class="bg-wec-blue w-6 h-6 flex items-center justify-center rounded-sm">
+                        <i class="fas fa-caret-right text-white"></i>
+                    </div>
+                </a>
+                <a href="#" class="text-white text-xl md:text-2xl font-bold py-3 px-4 hover:bg-black/20 transition-colors w-full relative z-10" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">
+                    Dividend
+                </a>
+                <a href="#" class="text-white text-xl md:text-2xl font-bold py-3 px-4 hover:bg-black/20 transition-colors w-full relative z-10" style="text-shadow: 1px 1px 3px rgba(0,0,0,0.8);">
+                    Corporate Responsibility Report
+                </a>
+            </div>
+
+            <!-- Right Hero Card -->
+            <div class="hidden md:block w-72 bg-white shadow-xl absolute right-8 top-1/2 transform -translate-y-1/2">
+                <img src="https://images.unsplash.com/photo-1591696205602-2f950c417cb9?auto=format&fit=crop&w=400&q=80" alt="Earnings Conference" class="w-full h-32 object-cover">
+                <div class="p-5">
+                    <p class="text-sm text-gray-700 font-medium mb-3 leading-snug">Listen to our earnings conferences and view our earnings information</p>
+                    <a href="#" class="text-wec-blue text-sm font-semibold flex items-center hover:underline">
+                        Quarterly earnings <i class="fas fa-arrow-right ml-1 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cards Section -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Card 1: Webcasts -->
+            <div class="bg-white flex flex-col shadow border border-gray-100 hover:shadow-md transition-shadow relative">
+                <div class="h-1 w-full bg-wec-blue absolute top-0 left-0"></div>
+                <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=400&q=80" alt="Webcasts" class="w-full h-36 object-cover border-t-4 border-wec-blue mt-1">
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-wec-blue text-lg font-semibold mb-3">Webcasts</h3>
+                        <p class="text-xs text-gray-600 mb-1">May 7, 2026: <a href="#" class="text-wec-blue hover:underline">Annual Meeting</a></p>
+                        <p class="text-xs text-gray-600">May 5, 2026: <a href="#" class="text-wec-blue hover:underline">Q1 Earnings</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Reports -->
+            <div class="bg-white flex flex-col shadow border border-gray-100 hover:shadow-md transition-shadow relative">
+                <div class="h-1 w-full bg-wec-green absolute top-0 left-0"></div>
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=400&q=80" alt="Reports" class="w-full h-36 object-cover border-t-4 border-wec-green mt-1">
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-wec-blue text-lg font-semibold mb-3">Reports</h3>
+                        <p class="text-xs text-gray-700 leading-relaxed">View WEC Energy Group annual reports and corporate responsibility reports.</p>
+                    </div>
+                    <div class="flex justify-end mt-4">
+                        <a href="#" class="bg-wec-green text-white w-5 h-5 flex items-center justify-center rounded-sm hover:opacity-90">
+                            <i class="fas fa-arrow-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Presentations -->
+            <div class="bg-white flex flex-col shadow border border-gray-100 hover:shadow-md transition-shadow relative">
+                <div class="h-1 w-full bg-wec-orange absolute top-0 left-0"></div>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=80" alt="Presentations" class="w-full h-36 object-cover border-t-4 border-wec-orange mt-1">
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-wec-blue text-lg font-semibold mb-3">Presentations</h3>
+                        <p class="text-xs text-gray-700 leading-relaxed">View our monthly investor book.</p>
+                    </div>
+                    <div class="flex justify-end mt-4">
+                        <a href="#" class="bg-wec-orange text-white w-5 h-5 flex items-center justify-center rounded-sm hover:opacity-90">
+                            <i class="fas fa-arrow-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Careers -->
+            <div class="bg-white flex flex-col shadow border border-gray-100 hover:shadow-md transition-shadow relative">
+                <div class="h-1 w-full bg-wec-darkblue absolute top-0 left-0"></div>
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=400&q=80" alt="Careers" class="w-full h-36 object-cover border-t-4 border-wec-darkblue mt-1">
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-wec-blue text-lg font-semibold mb-3">Careers</h3>
+                        <p class="text-xs text-gray-700 leading-relaxed mb-2">Talented and energetic?</p>
+                        <p class="text-xs text-gray-700 leading-relaxed">View opportunities and apply.</p>
+                    </div>
+                    <div class="flex justify-end mt-4">
+                        <a href="#" class="bg-wec-darkblue text-white w-5 h-5 flex items-center justify-center rounded-sm hover:opacity-90">
+                            <i class="fas fa-arrow-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Bottom Banner section -->
+    <footer class="bg-wec-blue text-white py-10 mt-auto border-t-4 border-wec-darkblue">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                
+                <a href="#" class="group flex flex-col items-center hover:opacity-80 transition-opacity">
+                    <h4 class="font-semibold text-sm mb-3">News Releases</h4>
+                    <svg class="w-10 h-10 stroke-current text-white fill-none stroke-2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1m2 13a2 2 0 0 1-2-2V7m2 13a2 2 0 0 0 2-2V9.5L18.5 7H17" />
+                        <line x1="7" y1="8" x2="11" y2="8" />
+                        <line x1="7" y1="12" x2="13" y2="12" />
+                        <line x1="7" y1="16" x2="13" y2="16" />
+                    </svg>
+                </a>
+                
+                <a href="#" class="group flex flex-col items-center hover:opacity-80 transition-opacity">
+                    <h4 class="font-semibold text-sm mb-3">Our Companies</h4>
+                    <svg class="w-10 h-10 stroke-current text-white fill-none stroke-2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="10" y="3" width="4" height="4" />
+                        <rect x="3" y="17" width="4" height="4" />
+                        <rect x="10" y="17" width="4" height="4" />
+                        <rect x="17" y="17" width="4" height="4" />
+                        <line x1="12" y1="7" x2="12" y2="13" />
+                        <line x1="5" y1="13" x2="19" y2="13" />
+                        <line x1="5" y1="13" x2="5" y2="17" />
+                        <line x1="12" y1="13" x2="12" y2="17" />
+                        <line x1="19" y1="13" x2="19" y2="17" />
+                    </svg>
+                </a>
+
+                <a href="#" class="group flex flex-col items-center hover:opacity-80 transition-opacity">
+                    <h4 class="font-semibold text-sm mb-3">Board of Directors</h4>
+                    <svg class="w-10 h-10 stroke-current text-white fill-none stroke-2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                </a>
+
+                <a href="#" class="group flex flex-col items-center hover:opacity-80 transition-opacity">
+                    <h4 class="font-semibold text-sm mb-3">WEC Stock Chart</h4>
+                    <svg class="w-10 h-10 stroke-current text-white fill-none stroke-2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                        <polyline points="17 6 23 6 23 12"></polyline>
+                    </svg>
+                </a>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
